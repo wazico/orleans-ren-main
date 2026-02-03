@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+    <head>
+        <meta charset="utf-8">
+        <title>Orléans Rénovation. Amélioration de votre habitat</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="artisan rénovation Orléans, rénovation intérieure Loiret, peinture Orléans, carrelage Orléans, placo Orléans, rénovation cuisine salle de bain, artisan bâtiment Orléans, travaux rénovation Loiret" name="keywords">
+        <meta content="Orléans Rénovation - Artisan spécialisé en rénovation intérieure dans l'agglomération orléanaise. Peinture, carrelage, placo, rénovation complète de cuisine et salle de bain. Devis gratuit. Intervention à Orléans, Fleury-les-Aubrais, Saint-Jean-de-Braye et environs." name="description">
+
+        <!-- Google Web Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet"> 
+
+        <!-- Icon Font Stylesheet -->
+        <!--link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+        <script src="https://kit.fontawesome.com/e30a9b208f.js" crossorigin="anonymous"></script>
+        <!-- Libraries Stylesheet -->
+        <link rel="stylesheet" href="lib/animate/animate.min.css"/>
+        <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+        
+        <!-- Leaflet CSS -->
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+
+
+        <!-- Customized Bootstrap Stylesheet -->
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Template Stylesheet -->
+        <link href="css/style.css" rel="stylesheet">
+
+        <!-- Open Graph / Facebook -->
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://wazico.github.io/orleans-ren/">
+        <meta property="og:title" content="Orléans Rénovation - Artisan rénovation intérieure">
+        <meta property="og:description" content="Artisan spécialisé en rénovation intérieure dans l'agglomération orléanaise. Peinture, carrelage, placo, rénovation complète. Devis gratuit.">
+        <meta property="og:image" content="https://wazico.github.io/orleans-ren/img/camion_renovation.jpg">
+
+        <!-- Twitter -->
+        <meta property="twitter:card" content="summary_large_image">
+        <meta property="twitter:url" content="https://wazico.github.io/orleans-ren/">
+        <meta property="twitter:title" content="Orléans Rénovation - Artisan rénovation intérieure">
+        <meta property="twitter:description" content="Artisan spécialisé en rénovation intérieure dans l'agglomération orléanaise. Peinture, carrelage, placo, rénovation complète. Devis gratuit.">
+        <meta property="twitter:image" content="https://wazico.github.io/orleans-ren/img/camion_renovation.jpg">
+
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "LocalBusiness",
+                "name": "Orléans Rénovation",
+                "@id": "https://wazico.github.io/orleans-ren/",
+                "url": "https://wazico.github.io/orleans-ren/",
+                "image" : "https://wazico.github.io/orleans-ren/img/camion_renovation.jpg",
+                "priceRange" : "€",
+                "telephone": "0783644464",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Orléans",
+                    "postalCode": "45000",
+                    "addressRegion": "Loiret",
+                    "addressCountry": "FR"
+                },
+                "geo": {
+                    "@type": "GeoCoordinates",
+                    "latitude": 47.9029,
+                    "longitude": 1.9093
+                },
+                "areaServed": {
+                    "@type": "City",
+                    "name": "Orléans"
+                },
+                "openingHoursSpecification": {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": [
+                        "Monday",
+                        "Tuesday",
+                        "Wednesday",
+                        "Thursday",
+                        "Friday"
+                    ],
+                    "opens": "08:00",
+                    "closes": "20:00"
+                },
+                "aggregateRating": {
+                    "@type": "AggregateRating",
+                    "ratingValue": "5",
+                    "reviewCount": "4"
+                },
+                "serviceType": [
+                    "Peinture",
+                    "Carrelage",
+                    "Pose de placo",
+                    "Rénovation cuisine",
+                    "Rénovation salle de bain",
+                    "Faïence"
+                ]
+            }
+        </script>
+    </head>
+
+    <body>
+
+        <!-- Spinner Start -->
+        <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-border text-dark" style="width: 3rem; height: 3rem;" role="status">
+                <span class="sr-only">Chargement...</span>
+            </div>
+        </div>
+        <!-- Spinner End -->
+
+        <!-- Topbar Start -->
+        <div class="container-fluid topbar bg-light px-5 d-none d-lg-block">
+            <div class="row gx-0 align-items-center">
+                <div class="col-lg-8 text-center text-lg-start mb-2 mb-lg-0">
+                    <div class="d-flex flex-wrap">
+                        <a  href="tel:+33783644464" class="text-muted small me-4 text-dark"><i class="fas fa-phone-alt text-success me-2"></i> 0783644464        </a>
+                        <!--a href="mailto:example@gmail.com" class="text-muted small me-0"><i class="fas fa-envelope text-dark me-2"></i>Example@gmail.com</a-->
+                        <a class="text-dark me-4" href="https://www.instagram.com/orleans_ren"><i class="fa-brands fa-instagram text-success me-2"></i> Nos réalisations sur Instragram</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center text-lg-end">
+                    <div class="d-inline-flex align-items-center" style="height: 45px;">
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Topbar End -->
+
+        <!-- Navbar & Hero Start -->
+        <div class="container-fluid position-relative p-0">
+            <nav class="navbar navbar-expand-lg navbar-light px-4 px-lg-5 py-3 py-lg-0">
+                <a href="index.html" class="navbar-brand p-0">
+                    <h1><i class="fas fa-paint-roller me-3"></i>Orléans Rénovation</h1>
+                    <!-- <img src="img/logo.png" alt="Logo"> -->
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="fa fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav ms-auto py-0">
+                        <a href="index.html" class="nav-item nav-link active">Accueil</a>
+                        <a href="#about" class="nav-item nav-link">À propos</a>
+                        <a href="#service" class="nav-item nav-link">Services</a>
+                        <a href="#portfolio" class="nav-item nav-link">Réalisations</a>
+                        <a href="#zone" class="nav-item nav-link">Zone</a>
+                        <a href="#contact" class="nav-item nav-link">Contact</a>
+                        <a href="#avis" class="nav-item nav-link">Avis</a>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Carousel Start -->
+            <div class="header-carousel owl-carousel">
+                <div class="header-carousel-item">
+                                <img src="img/colle_carrelage_renovation.jpg" class="img-fluid w-100" alt="Travaux de carrelage et rénovation intérieure à Orléans">
+                    <div class="carousel-caption">
+                        <div class="container">
+                            <div class="row gy-0 gx-5">
+                                <div class="col-lg-0 col-xl-5"></div>
+                                <div class="col-xl-7 animated fadeInLeft">
+                                    <div class="text-sm-center text-md-end">
+                                        <h4 class="text-uppercase fw-bold mb-4" style="color: rgba(255, 255, 255, 0.95); letter-spacing: 0.15em;">Orléans rénovation</h4>
+                                        <h1 class="display-4 text-white mb-4" style="font-weight: 800;">Amélioration de votre habitat</h1>
+                                        <p class="mb-5 fs-5" style="color: rgba(255, 255, 255, 0.95);">Nous réalisons tous vos travaux de bâtiment intérieur, carrelage, placo, peinture, bandes...
+                                            tout ce qui permet de réaliser le projet de vos rêves !
+                                        </p>
+                                        <div class="d-flex justify-content-center justify-content-md-end flex-shrink-0 mb-4">
+                                            <a class="btn btn-success py-3 px-5" href="tel:+33783644464" style="font-size: 16px; font-weight: 600;">
+                                                <i class="fas fa-phone-alt me-3"></i>
+                                                0783644464
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Carousel End -->
+        </div>
+        <!-- Navbar & Hero End -->
+
+
+        <!-- About Start -->
+        <div id="about" class="container-fluid about py-5">
+            <div class="container py-5">
+                <div class="row g-5 align-items-center">
+                    <div class="col-xl-7 wow" data-wow-delay="0s">
+                        <div>
+                            <h4>Qui sommes-nous?</h4>
+                            <h1 class="display-5 mb-4">Satisfaire vos projets de rénovation de votre habitat : notre priorité</h1>
+                            <p class="mb-4">Artisan passionné par la rénovation, 
+                                j'interviens dans l'agglomération orléanaise 
+                                pour donner vie à vos projets d'aménagement intérieur. 
+                                Que ce soit pour la peinture, la pose de placo, 
+                                ou la rénovation complète de votre cuisine ou salle de bain, 
+                                je mets mon savoir-faire à votre service. 
+                                Basé dans le Loiret, je me déplace à Orléans, Fleury-les-Aubrais, 
+                                Saint-Jean-de-Braye, Saran, Olivet, Saint Denis en Val, Saint Jean le Blanc,
+                                Saint Cyr en val et les environs. 
+                                Chaque projet est une nouvelle opportunité d'améliorer 
+                                votre espace de vie, avec des matériaux de qualité 
+                                et un travail soigné. Contactez-moi pour un 
+                                devis personnalisé et concrétisez vos envies 
+                                avec un artisan local à votre écoute.
+                            </p>
+                            <div class="row g-4">
+                                <div class="col-md-6 col-lg-6 col-xl-6">
+                                    <div class="d-flex">
+                                        <div><i class="fas fa-heart fa-3x text-success"></i></div>
+                                        <div class="ms-4">
+                                            <h4>La passion du travail bien fait</h4>
+                                            <p>Nous aimons que notre travail soit bien fait et qu'il corresponde à 100% à vos envies et vos attentes. 
+                                                Nous mettons tout en oeuvre pour rénover votre habitat comme notre propre maison.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-6 col-xl-6">
+                                    <div class="d-flex">
+                                        <div><i class="fas fa-clock fa-3x text-success"></i></div>
+                                        <div class="ms-4">
+                                            <h4>Notre expérience, à votre service</h4>
+                                            <p>Artisan depuis plusieurs années, nous avons à notre actif plusieurs chantiers de rénovation.<p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="d-flex">
+                                        <i class="fas fa-phone-alt fa-2x text-success me-4"></i>
+                                        <div>
+                                            <h4>Appelez nous</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="d-flex">
+                                        <div>
+                                            <a class="btn btn-success rounded-pill py-3 px-4 px-md-5 ms-2" href="tel:+33783644464">
+                                                0783644464
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            </div>
+        </div>
+        <!-- About End -->
+
+        <!-- Services Start -->
+        <div id='service' class="container-fluid service pb-5">
+            <div class="container pb-5">
+                <div class="text-center mx-auto pb-5 wow" data-wow-delay="0s" style="max-width: 800px;">
+                    <h4>Mes services</h4>
+                    <h1 class="display-5 mb-4">Au delà d'un service</h1>
+                    <p class="mb-0">De la renovation complète à la décoration, nous réalisons tous vos projets
+                    </p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4 wow" data-wow-delay="0s">
+                        <div class="service-item">
+                            <div class="service-img">
+                                <img src="img/peinture_renovation.jpg" class="img-fluid rounded-top w-100" alt="Travaux de peinture intérieure - Orléans Rénovation">
+                            </div>
+                            <div class="rounded-bottom p-4">
+                                <a href="#" class="h4 d-inline-block mb-4">Peinture</a>
+                                <p class="mb-4">Couleur, blanc, velour, mat, nous vous conseillons sur le choix de votre peinture avant de réaliser le chantier
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 wow" data-wow-delay="0s">
+                        <div class="service-item">
+                            <div class="service-img">
+                                <img src="img/faience_renovation.jpg" class="img-fluid rounded-top w-100" alt="Pose de faïence et carrelage - Salle de bain Orléans">
+                            </div>
+                            <div class="rounded-bottom p-4">
+                                <a href="#" class="h4 d-inline-block mb-4">Faïence</a>
+                                <p class="mb-4">Envie de carreaux métro dans la cuisine ou bien de faïences plus classiques dans la salle de bain? Pas de problème!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-4 wow" data-wow-delay="0s">
+                        <div class="service-item">
+                            <div class="service-img">
+                                <img src="img/renovation_renovation.jpg" class="img-fluid rounded-top w-100" alt="Rénovation complète d'appartement - Orléans">
+                            </div>
+                            <div class="rounded-bottom p-4">
+                                <a href="#" class="h4 d-inline-block mb-4">Renovation totale</a>
+                                <p class="mb-4">Si votre projet est aussi grand que votre logement, nous sommes à la hauteur du défi
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-4 wow" data-wow-delay="0s">
+                        <div class="service-item">
+                            <div class="service-img">
+                                <img src="img/carrelage_salon_renovation.jpg" class="img-fluid rounded-top w-100" alt="Pose de carrelage salon - Rénovation Orléans">
+                            </div>
+                            <div class="rounded-bottom p-4">
+                                <a href="#" class="h4 d-inline-block mb-4">Carrelage</a>
+                                <p class="mb-4">Carreaux de toutes tailles, dans une pièce à vivre ou dans une salle de bain.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 wow" data-wow-delay="0s">
+                        <div class="service-item">
+                            <div class="service-img">
+                                <img src="img/cuisine_renovation.jpg" class="img-fluid rounded-top w-100" alt="Rénovation complète de cuisine - Orléans Rénovation">
+                            </div>
+                            <div class="rounded-bottom p-4">
+                                <a href="#" class="h4 d-inline-block mb-4">Cuisine, salle de bain</a>
+                                <p class="mb-4">Une pièce à rénover comme une salle de bain? une chambre? C'est avec plaisir que nous donnerons vie à votre projet
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 wow" data-wow-delay="0s">
+                        <div class="service-item">
+                            <div class="service-img">
+                                <img src="img/placo_renovation.jpg" class="img-fluid rounded-top w-100" alt="Pose de placo et plaques de plâtre - Orléans">
+                            </div>
+                            <div class="rounded-bottom p-4">
+                                <a href="#" class="h4 d-inline-block mb-4">Placo, bandes, faux plafond</a>
+                                <p class="mb-4">Les plaques de plâtre n'ont pas de secret pour nous 
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                    
+                </div>
+            </div>
+        </div>
+        <!-- Services End -->
+
+        <!-- Portfolio Start -->
+        <div id="portfolio" class="container-fluid portfolio pb-5">
+            <div class="container pb-5">
+                <div class="text-center mx-auto pb-5 wow fadeInUp" data-wow-delay="0s" style="max-width: 800px;">
+                    <h4>Portfolio</h4>
+                    <h1 class="display-5 mb-4">Nos réalisations</h1>
+                    <p class="mb-0">Découvrez quelques-unes de nos réalisations récentes. Chaque projet est unique et réalisé avec soin.
+                    </p>
+                </div>
+                <div class="row g-4 mb-4">
+                    <div class="col-12 text-center">
+                        <div class="portfolio-filter">
+                            <button class="btn btn-outline-success active" data-filter="*">Tous</button>
+                            <button class="btn btn-outline-success" data-filter=".peinture">Peinture</button>
+                            <button class="btn btn-outline-success" data-filter=".carrelage">Carrelage</button>
+                            <button class="btn btn-outline-success" data-filter=".placo">Placo</button>
+                            <button class="btn btn-outline-success" data-filter=".renovation">Rénovation</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4 portfolio-items">
+                    <div class="col-md-6 col-lg-4 portfolio-item peinture">
+                        <div class="portfolio-box">
+                            <a href="img/peinture_renovation.jpg" data-lightbox="portfolio" data-title="Travaux de peinture - Orléans">
+                                <img src="img/peinture_renovation.jpg" class="img-fluid w-100 rounded" alt="Peinture rénovation">
+                                <div class="portfolio-overlay">
+                                    <div class="portfolio-text">
+                                        <h5>Peinture</h5>
+                                        <p>Rénovation complète</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 portfolio-item carrelage">
+                        <div class="portfolio-box">
+                            <a href="img/carrelage_salon_renovation.jpg" data-lightbox="portfolio" data-title="Pose de carrelage - Salon">
+                                <img src="img/carrelage_salon_renovation.jpg" class="img-fluid w-100 rounded" alt="Carrelage salon">
+                                <div class="portfolio-overlay">
+                                    <div class="portfolio-text">
+                                        <h5>Carrelage</h5>
+                                        <p>Salon moderne</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 portfolio-item carrelage">
+                        <div class="portfolio-box">
+                            <a href="img/carrelage_bois_renovation.jpg" data-lightbox="portfolio" data-title="Carrelage aspect bois">
+                                <img src="img/carrelage_bois_renovation.jpg" class="img-fluid w-100 rounded" alt="Carrelage bois">
+                                <div class="portfolio-overlay">
+                                    <div class="portfolio-text">
+                                        <h5>Carrelage</h5>
+                                        <p>Aspect bois</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 portfolio-item placo">
+                        <div class="portfolio-box">
+                            <a href="img/placo_renovation.jpg" data-lightbox="portfolio" data-title="Travaux de placo">
+                                <img src="img/placo_renovation.jpg" class="img-fluid w-100 rounded" alt="Placo rénovation">
+                                <div class="portfolio-overlay">
+                                    <div class="portfolio-text">
+                                        <h5>Placo</h5>
+                                        <p>Pose professionnelle</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 portfolio-item renovation">
+                        <div class="portfolio-box">
+                            <a href="img/cuisine_renovation.jpg" data-lightbox="portfolio" data-title="Rénovation cuisine complète">
+                                <img src="img/cuisine_renovation.jpg" class="img-fluid w-100 rounded" alt="Cuisine rénovation">
+                                <div class="portfolio-overlay">
+                                    <div class="portfolio-text">
+                                        <h5>Rénovation</h5>
+                                        <p>Cuisine complète</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 portfolio-item renovation">
+                        <div class="portfolio-box">
+                            <a href="img/salle_de_bain_renovation.jpg" data-lightbox="portfolio" data-title="Rénovation salle de bain">
+                                <img src="img/salle_de_bain_renovation.jpg" class="img-fluid w-100 rounded" alt="Salle de bain rénovation">
+                                <div class="portfolio-overlay">
+                                    <div class="portfolio-text">
+                                        <h5>Rénovation</h5>
+                                        <p>Salle de bain</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-5">
+                    <a href="https://www.instagram.com/orleans_ren" class="btn btn-success rounded-pill py-3 px-5" target="_blank">
+                        <i class="fa-brands fa-instagram me-2"></i>Voir plus sur Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- Portfolio End -->
+
+        <!-- Zone d'intervention Start -->
+        <div id="zone" class="container-fluid zone-intervention py-5 bg-light">
+            <div class="container py-5">
+                <div class="text-center mx-auto pb-5 wow fadeInUp" data-wow-delay="0s" style="max-width: 800px;">
+                    <h4>Zone d'intervention</h4>
+                    <h1 class="display-5 mb-4">Où intervenons-nous ?</h1>
+                    <p class="mb-0">Nous intervenons dans toute l'agglomération orléanaise et les communes environnantes du Loiret.
+                    </p>
+                </div>
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0s">
+                        <div id="map" style="height: 500px; border-radius: 10px; overflow: hidden;"></div>
+                    </div>
+                    <div class="col-lg-6 wow fadeInRight" data-wow-delay="0s">
+                        <h3 class="mb-4">Communes desservies</h3>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Orléans</li>
+                                    <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Fleury-les-Aubrais</li>
+                                    <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Saint-Jean-de-Braye</li>
+                                    <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Saran</li>
+                                    <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Olivet</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Saint Denis en Val</li>
+                                    <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Saint Jean le Blanc</li>
+                                    <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Saint Cyr en Val</li>
+                                    <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Et environs</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="mt-4 p-4 bg-white rounded">
+                            <h5 class="mb-3 text-primary"><i class="fas fa-info-circle me-2"></i>Intervention rapide</h5>
+                            <p class="mb-0">Pour les communes de l'agglomération orléanaise, nous proposons une intervention rapide sous 48h pour les urgences.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Zone d'intervention End -->
+
+        <!-- Certifications Start -->
+        <div id="certifications" class="container-fluid certifications py-5">
+            <div class="container py-5">
+                <div class="text-center mx-auto pb-5 wow fadeInUp" data-wow-delay="0s" style="max-width: 800px;">
+                    <h4>Certifications</h4>
+                    <h1 class="display-5 mb-4">Nos garanties et qualifications</h1>
+                    <p class="mb-0">Un artisan qualifié, assuré et à votre écoute pour tous vos projets de rénovation.
+                    </p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="certification-item text-center p-4 bg-light rounded">
+                            <i class="fas fa-shield-alt fa-4x text-success mb-3"></i>
+                            <h5 class="mb-3">Assurance décennale</h5>
+                            <p class="mb-0">Couverture complète pour tous nos travaux de rénovation</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.2s">
+                        <div class="certification-item text-center p-4 bg-light rounded">
+                            <i class="fas fa-certificate fa-4x text-success mb-3"></i>
+                            <h5 class="mb-3">Garantie travaux</h5>
+                            <p class="mb-0">Garantie sur tous nos travaux réalisés</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="certification-item text-center p-4 bg-light rounded">
+                            <i class="fas fa-tools fa-4x text-success mb-3"></i>
+                            <h5 class="mb-3">Expérience</h5>
+                            <p class="mb-0"><span data-toggle="counter-up">10</span>+ années d'expérience</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.4s">
+                        <div class="certification-item text-center p-4 bg-light rounded">
+                            <i class="fas fa-project-diagram fa-4x text-success mb-3"></i>
+                            <h5 class="mb-3">Projets réalisés</h5>
+                            <p class="mb-0"><span data-toggle="counter-up">200</span>+ chantiers à notre actif</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Certifications End -->
+
+        <!-- Processus Start -->
+        <div id="processus" class="container-fluid processus py-5 bg-light">
+            <div class="container py-5">
+                <div class="text-center mx-auto pb-5 wow fadeInUp" data-wow-delay="0s" style="max-width: 800px;">
+                    <h4>Notre processus</h4>
+                    <h1 class="display-5 mb-4">Comment ça se passe ?</h1>
+                    <p class="mb-0">Un processus simple et transparent pour mener à bien votre projet de rénovation.
+                    </p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="processus-item text-center p-4 bg-white rounded">
+                            <div class="processus-number mb-3">
+                                <span class="d-inline-flex align-items-center justify-content-center bg-success text-white rounded-circle" style="width: 60px; height: 60px; font-size: 24px; font-weight: bold;">1</span>
+                            </div>
+                            <h5 class="mb-3">Devis gratuit</h5>
+                            <p class="mb-0">Contactez-nous pour discuter de votre projet. Nous vous proposons un devis gratuit et détaillé sous 48h.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.2s">
+                        <div class="processus-item text-center p-4 bg-white rounded">
+                            <div class="processus-number mb-3">
+                                <span class="d-inline-flex align-items-center justify-content-center bg-success text-white rounded-circle" style="width: 60px; height: 60px; font-size: 24px; font-weight: bold;">2</span>
+                            </div>
+                            <h5 class="mb-3">Planification</h5>
+                            <p class="mb-0">Une fois le devis accepté, nous planifions ensemble les dates d'intervention selon vos disponibilités.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="processus-item text-center p-4 bg-white rounded">
+                            <div class="processus-number mb-3">
+                                <span class="d-inline-flex align-items-center justify-content-center bg-success text-white rounded-circle" style="width: 60px; height: 60px; font-size: 24px; font-weight: bold;">3</span>
+                            </div>
+                            <h5 class="mb-3">Réalisation</h5>
+                            <p class="mb-0">Nous réalisons vos travaux avec soin, dans les délais convenus, en respectant votre espace de vie.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.4s">
+                        <div class="processus-item text-center p-4 bg-white rounded">
+                            <div class="processus-number mb-3">
+                                <span class="d-inline-flex align-items-center justify-content-center bg-success text-white rounded-circle" style="width: 60px; height: 60px; font-size: 24px; font-weight: bold;">4</span>
+                            </div>
+                            <h5 class="mb-3">Finition</h5>
+                            <p class="mb-0">Nous effectuons les finitions avec attention aux détails pour un résultat impeccable.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="processus-item text-center p-4 bg-white rounded">
+                            <div class="processus-number mb-3">
+                                <span class="d-inline-flex align-items-center justify-content-center bg-success text-white rounded-circle" style="width: 60px; height: 60px; font-size: 24px; font-weight: bold;">5</span>
+                            </div>
+                            <h5 class="mb-3">Suivi</h5>
+                            <p class="mb-0">Nous restons à votre disposition après les travaux pour tout suivi ou intervention nécessaire.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Processus End -->
+
+        <!-- Contact Start -->
+        <div id="contact" class="container-fluid contact py-5">
+            <div class="container py-5">
+                <div class="text-center mx-auto pb-5 wow fadeInUp" data-wow-delay="0s" style="max-width: 800px;">
+                    <h4>Contact</h4>
+                    <h1 class="display-5 mb-4">Contactez-nous pour votre devis gratuit</h1>
+                    <p class="mb-0">N'hésitez pas à nous contacter directement par téléphone ou via Instagram pour discuter de votre projet.
+                    </p>
+                </div>
+                <div class="row g-5 justify-content-center">
+                    <div class="col-lg-8 col-xl-6 wow fadeInUp" data-wow-delay="0s">
+                        <div class="contact-info text-center">
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <div class="d-flex flex-column align-items-center mb-4">
+                                        <div class="flex-shrink-0 mb-3">
+                                            <i class="fas fa-phone-alt fa-3x text-success"></i>
+                                        </div>
+                                        <h5 class="mb-2">Téléphone</h5>
+                                        <p class="mb-0"><a href="tel:+33783644464" class="text-dark fs-5 fw-bold">07 83 64 44 64</a></p>
+                                        <a href="tel:+33783644464" class="btn btn-success mt-3">
+                                            <i class="fas fa-phone-alt me-2"></i>Appeler maintenant
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="d-flex flex-column align-items-center mb-4">
+                                        <div class="flex-shrink-0 mb-3">
+                                            <i class="fab fa-instagram fa-3x text-success"></i>
+                                        </div>
+                                        <h5 class="mb-2">Instagram</h5>
+                                        <p class="mb-0"><a href="https://www.instagram.com/orleans_ren" target="_blank" class="text-dark">@orleans_ren</a></p>
+                                        <a href="https://www.instagram.com/orleans_ren" target="_blank" class="btn btn-outline-success mt-3">
+                                            <i class="fab fa-instagram me-2"></i>Voir nos réalisations
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="d-flex flex-column align-items-center mb-4">
+                                        <div class="flex-shrink-0 mb-3">
+                                            <i class="fas fa-map-marker-alt fa-3x text-success"></i>
+                                        </div>
+                                        <h5 class="mb-2">Zone d'intervention</h5>
+                                        <p class="mb-0">Agglomération orléanaise et environs</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="d-flex flex-column align-items-center mb-4">
+                                        <div class="flex-shrink-0 mb-3">
+                                            <i class="fas fa-clock fa-3x text-success"></i>
+                                        </div>
+                                        <h5 class="mb-2">Horaires</h5>
+                                        <p class="mb-0">Lundi - Vendredi<br>8h - 20h</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Contact End -->
+
+
+
+        <!-- Testimonial Start -->
+        <div id="avis" class="container-fluid testimonial pb-5">
+            <div class="container pb-5">
+                <div class="text-center mx-auto pb-5 wow fadeInUp" data-wow-delay="0s" style="max-width: 800px;">
+                    <h4>Témoignages</h4>
+                    <h1 class="display-5 mb-4">Avis clients</h1>
+                    <p class="mb-0">Ils nous ont fait confiance et ont souhaité témoigner de leur expérience. Découvrez ce que nos clients disent de notre travail.
+                    </p>
+                </div>
+                <div class="owl-carousel testimonial-carousel wow fadeInUp" data-wow-delay="0s">
+                    <div class="testimonial-item">
+                        <div class="testimonial-header">
+                            <div class="testimonial-quote-icon">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <div class="testimonial-meta">
+                                <h5 class="mb-1">Sophie</h5>
+                                <p class="mb-0 text-muted small">
+                                    <i class="fas fa-map-marker-alt me-1"></i>Orléans
+                                </p>
+                                <p class="mb-0 text-muted small">
+                                    <i class="fas fa-tools me-1"></i>Rénovation salle de bain
+                                </p>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-rating mb-3">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="testimonial-text">
+                                <p class="mb-0">"Excellent travail ! Nous avons fait appel pour la rénovation de notre salle de 
+                                    bain et le résultat est au-delà de nos attentes. Professionnel, ponctuel, et toujours à l'écoute. Je recommande vivement !"
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item">
+                        <div class="testimonial-header">
+                            <div class="testimonial-quote-icon">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <div class="testimonial-meta">
+                                <h5 class="mb-1">Marc</h5>
+                                <p class="mb-0 text-muted small">
+                                    <i class="fas fa-map-marker-alt me-1"></i>Fleury-les-Aubrais
+                                </p>
+                                <p class="mb-0 text-muted small">
+                                    <i class="fas fa-tools me-1"></i>Rénovation cuisine
+                                </p>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-rating mb-3">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="testimonial-text">
+                                <p class="mb-0">"Un vrai artisan de confiance ! Il a rénové notre cuisine avec une grande attention aux détails. 
+                                    Le chantier a été propre et les délais respectés. Nous sommes ravis du résultat."
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item">
+                        <div class="testimonial-header">
+                            <div class="testimonial-quote-icon">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <div class="testimonial-meta">
+                                <h5 class="mb-1">Claire</h5>
+                                <p class="mb-0 text-muted small">
+                                    <i class="fas fa-map-marker-alt me-1"></i>Saint-Jean-de-Braye
+                                </p>
+                                <p class="mb-0 text-muted small">
+                                    <i class="fas fa-tools me-1"></i>Peinture & Placo
+                                </p>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-rating mb-3">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="testimonial-text">
+                                <p class="mb-0">"Je suis ravi de la rénovation ! Les travaux de peinture et placo ont été réalisés avec soin et dans les délais. Un artisan sérieux et sympathique. Je referai appel à lui sans hésiter."</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item">
+                        <div class="testimonial-header">
+                            <div class="testimonial-quote-icon">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <div class="testimonial-meta">
+                                <h5 class="mb-1">Thomas</h5>
+                                <p class="mb-0 text-muted small">
+                                    <i class="fas fa-map-marker-alt me-1"></i>Saran
+                                </p>
+                                <p class="mb-0 text-muted small">
+                                    <i class="fas fa-tools me-1"></i>Rénovation salle de bain
+                                </p>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-rating mb-3">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="testimonial-text">
+                                <p class="mb-0">"Super expérience ! Notre salle de bain a été transformée en un temps record et avec un résultat impeccable. Artisan très professionnel, à l'écoute et minutieux. Je le recommande à 100 %."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Testimonial End -->
+
+        <!-- Footer Start -->
+        <div class="container-fluid footer py-5 wow fadeIn" data-wow-delay="0s">
+            <div class="container py-5 border-start-0 border-end-0" style="border: 1px solid; border-color: rgb(255, 255, 255, 0.08);">
+                <div class="row g-5">
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item">
+                            <h4 class="text-dark mb-4">Liens rapides</h4>
+                            <a class="text-white" href="#about"><i class="fas fa-angle-right me-2"></i> Qui sommes nous?</a>
+                            <a class="text-white" href="#service"><i class="fas fa-angle-right me-2"></i> Services</a>
+                            <a class="text-white" href="#avis"><i class="fas fa-angle-right me-2"></i> Ils nous recommandent</a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item">
+                            <h4 class="text-dark mb-4">Infos de contact</h4>
+                            <div class="d-flex align-items-center">
+                                <i class="fa fa-phone-alt text-dark me-3"></i>
+                                <p class="text-white mb-0">0783644464</p>
+                            </div>
+                            <!--div class="d-flex align-items-center mb-4">
+                                <i class="fab fa-firefox-browser text-dark me-3"></i>
+                                <p class="text-white mb-0">votresite@ex.com</p>
+                            </div-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End -->
+        
+        <!-- Copyright Start -->
+        <div class="container-fluid copyright py-4">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-6 text-center text-md-start mb-md-0">
+                        <span class="text-body"><a href="#" class="border-bottom text-white"><i class="fas fa-copyright text-light me-2"></i>Orléans Rénovation</a>, Tous droits réservés.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Copyright End -->
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-success btn-lg-square rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>   
+
+        
+        <!-- JavaScript Libraries -->
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="lib/wow/wow.min.js"></script>
+        <script src="lib/easing/easing.min.js"></script>
+        <script src="lib/waypoints/waypoints.min.js"></script>
+        <script src="lib/counterup/counterup.min.js"></script>
+        <script src="lib/lightbox/js/lightbox.min.js"></script>
+        <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+        
+        <!-- Leaflet JS -->
+        <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+        <!-- Template Javascript -->
+        <script src="js/main.js"></script>
+    </body>
+
+</html>
